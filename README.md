@@ -23,3 +23,7 @@ interim][1] and as a possibility to touch other subjects.
 [1]: https://github.com/t2trg/2025-10-composable-code
 
 A slightly more structured agenda will emerge closer to the meeting.
+
+## Notes
+
+https://t2trg.github.io/2025-side-ietf124/2025-side-ietf124-notes.html

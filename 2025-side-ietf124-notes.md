@@ -2,6 +2,8 @@
 
 Monday, 2025-11-05 08:00..09:00 EST (Montreal)
 
+https://t2trg.github.io/2025-side-ietf124/2025-side-ietf124-notes.html
+
 ## Introductions   {#introductions}
 
 * Carsten Bormann
