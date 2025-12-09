@@ -52,7 +52,7 @@ LLM
 CB: Connected to discoverably work. SDF to YANG translation played any
 role?
 
-AP: yes, for finetuning models \[...\] Models often make little mistakes
+AP: Models often make little mistakes
 like forgetting brackets at the end, need an additional step to fix the
 code produced.
 
